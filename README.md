@@ -4,10 +4,10 @@
 
 # The Resolution I Already Broke
 
-A tiny Python program that writes one funny line to `/output/entry.txt`: a
-New Year's resolution to answer texts the same day, broken twice over —
-first by writing an apology for replying late, then by leaving even that
-apology unsent in drafts.
+A tiny Python program that writes one funny line (a single line, under
+160 characters) to `/output/entry.txt`: a New Year's resolution to reply
+to texts the same day, broken twice over — first by drafting an apology
+for replying late, then by leaving even that apology sitting in drafts.
 
 Run it with:
 
